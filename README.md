@@ -1,73 +1,167 @@
-# Dhouha Khaldi: Portfolio
+#  Dhouha Khaldi — Personal Portfolio
 
-Personal portfolio built with **React 18, Vite, Tailwind CSS, Framer Motion and Lucide React**.
-Live URL: https://dou2004.github.io/
+<div align="center">
 
-## Quick start
+### Full-Stack Developer | Master's Student in Network & Systems Security | Cybersecurity & DevOps Enthusiast
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-00B4D8?style=for-the-badge&logo=vercel&logoColor=white)](https://dhouha-portfolio.vercel.app)
+[![GitHub](https://img.shields.io/badge/GitHub-dou2004-181717?style=for-the-badge&logo=github)](https://github.com/dou2004)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/dhouha-khaldi-1a959330a)
+
+**Welcome to my personal portfolio repository!**
+
+A modern, responsive website showcasing my academic background, technical skills, projects, and professional journey.
+
+</div>
+
+---
+
+##  Live Demo
+
+**Explore my portfolio:**
+
+ [https://dhouha-portfolio.vercel.app](https://dhouha-portfolio.vercel.app)
+
+##  About Me
+
+I'm **Dhouha Khaldi**, a Software Engineering and Information Systems graduate from the Faculty of Sciences of Gabès, Tunisia.
+
+Currently pursuing a Professional Master's degree in **Network & Information Systems Security**, I am passionate about building software applications and exploring cybersecurity, infrastructure security, and DevOps practices.
+
+My interests include:
+
+- Full-Stack Web Development
+- Software Engineering
+- Cybersecurity & Network Security
+- DevOps & DevSecOps
+- Linux & Systems Administration
+- Cloud Computing
+
+## Features
+
+- **Modern Design:** Clean and professional user interface.
+- **Responsive Layout:** Adapted to desktop, tablet, and mobile devices.
+- **Animated Hero Section:** Dynamic typing effect and smooth entrance animations.
+- **About Me:** Personal introduction and academic background.
+- **Education:** Academic journey and qualifications.
+- **Technical Skills:** Organized technology and tool categories.
+- **Featured Projects:** Overview of selected academic and personal projects.
+- **Experience:** Professional internship presentation.
+- **Contact Section:** Direct links to professional platforms.
+- **Dark / Light Mode:** Theme customization.
+
+##  Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Frontend | React, JavaScript |
+| Build Tool | Vite |
+| Styling | Tailwind CSS |
+| Animations | Framer Motion |
+| Icons | Lucide React |
+| Deployment | Vercel |
+| Version Control | Git & GitHub |
+
+##  Featured Projects
+
+###  AcadFolio — Academic Portfolio Platform
+A web-based platform for managing academic profiles and research activities.
+
+**Technologies:** React, Vite, Node.js, Express.js, PostgreSQL, Sequelize, JWT.
+
+###  UniTicket — University Restaurant Ticketing Platform
+A JEE-based digital ticketing application featuring QR code generation and scanning.
+
+**Technologies:** Java, JEE, Servlets, MySQL, QR Code.
+
+###  Eco-Fashion Platform
+A TypeScript-based web application focused on sustainable fashion.
+
+###  Retro-Rift
+A retro-inspired web project exploring interactive design.
+
+##  Run Locally
+
+To run this project on your local machine:
+
+**1. Clone the repository**
+
+```bash
+git clone https://github.com/dou2004/dhouha-portfolio.git
+```
+
+**2. Navigate to the project directory**
+
+```bash
+cd dhouha-portfolio
+```
+
+**3. Install dependencies**
 
 ```bash
 npm install
-npm run dev        # http://localhost:5173
-npm run build      # production build in dist/
-npm run preview    # preview the production build
 ```
 
-Requires Node.js 18 or newer.
+**4. Start the development server**
 
-## Update your content
-
-All personal data lives in **`src/config/site.js`**: profile, social links, education, skills, projects, experience.
-
-- **Project links**: edit `repoUrl` of each project. Buttons read "GitHub profile" while the URL equals your profile URL and switch to "Source code" once you set a real repository URL.
-- **Live demos**: set `demoUrl` on a project. The "Live Demo" button only appears when it is set.
-- **Screenshots**: put images in `public/projects/` and set `image: assetUrl('projects/name.png')`. Without an image, a placeholder is shown.
-- **CV**: replace `public/cv/Dhouha_Khaldi_CV.pdf` (currently a placeholder) with your real PDF, keeping the file name, or change `cvPath`.
-- **Colors**: CSS variables at the top of `src/index.css` (light and dark palettes).
-- **SEO**: title, description, canonical URL, and JSON-LD in `index.html`. Add an `og:image` once you have a preview image.
-
-## Project structure
-
-```
-src/
-  config/site.js      all content and links
-  components/         Navbar, Hero, About, Education, Skills, Projects, Experience, Learning, Contact, Footer
-  hooks/              useTheme, useTyping, useActiveSection
-  index.css           design tokens (light/dark) and shared styles
-public/               favicon, CV placeholder
-.github/workflows/    GitHub Pages deployment
+```bash
+npm run dev
 ```
 
-## Deploy to GitHub Pages (https://dou2004.github.io/)
+**5. Build for production**
 
-1. Create a **public** repository named exactly **`dou2004.github.io`** on GitHub.
-2. Push this project to its `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial portfolio"
-   git branch -M main
-   git remote add origin https://github.com/dou2004/dou2004.github.io.git
-   git push -u origin main
-   ```
-3. On GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-4. The workflow in `.github/workflows/deploy.yml` builds and publishes the site on every push to `main`. Follow progress in the **Actions** tab. The site goes live at https://dou2004.github.io/.
-
-The Vite `base` is `/`, which is correct for a user site. If you use a different repository name (for example `portfolio`), the site is served at `https://dou2004.github.io/portfolio/`; set the base in the workflow build step:
-
-```yaml
-- run: npm run build
-  env:
-    VITE_BASE: /portfolio/
+```bash
+npm run build
 ```
 
-## Deploy to Vercel (alternative)
+##  Project Structure
 
-1. Import the repository on https://vercel.com/new.
-2. Framework preset: **Vite**. Build command: `npm run build`. Output directory: `dist`.
-3. Deploy. No extra configuration is needed (base `/`).
+```text
+dhouha-portfolio/
+│
+├── public/
+│   ├── images/
+│   └── cv.pdf
+│
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── config/
+│   ├── hooks/
+│   ├── App.jsx
+│   └── main.jsx
+│
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
 
-## Notes
+*The structure above illustrates the main organization of the application.*
 
-- Dark mode is the default; the choice is saved in `localStorage`.
-- Animations respect the system "reduce motion" setting.
-- Fonts (Bricolage Grotesque, Instrument Sans, JetBrains Mono) load from Google Fonts.
+##  Deployment
+
+This portfolio is deployed using **Vercel**.
+
+Every update pushed to the connected GitHub repository can trigger a new deployment automatically.
+
+Live website: [dhouha-portfolio.vercel.app](https://dhouha-portfolio.vercel.app)
+
+##  Contact
+
+I'm open to internships, collaborations, and opportunities in Software Engineering, Full-Stack Development, and Cybersecurity.
+
+- **Email:** douhakhaldi0@gmail.com
+- **LinkedIn:** [Dhouha Khaldi](https://www.linkedin.com/in/dhouha-khaldi-1a959330a)
+- **GitHub:** [dou2004](https://github.com/dou2004)
+- **Portfolio:** [Visit Website](https://dhouha-portfolio.vercel.app)
+
+---
+
+<div align="center">
+
+**Designed and developed by Dhouha Khaldi**
+
+© 2026 Dhouha Khaldi. All rights reserved.
+
+</div>
