@@ -67,18 +67,34 @@ export default function Hero() {
           className="lg:col-span-5"
         >
           {profile.photo && (
-  <div className="mb-8 flex justify-center lg:justify-end">
-    <img
-      src={assetUrl(profile.photo)}
-      alt={`Portrait of ${profile.name}`}
-      width="640"
-      height="640"
-      fetchpriority="high"
-      className="h-80 w-80 rounded-full border-2 border-accent object-cover shadow-2xl shadow-accent/20 sm:h-96 sm:w-96 lg:h-[28rem] lg:w-[28rem]"
-    />
-  </div>
-)}
-         
+            <img
+              src={assetUrl(profile.photo)}
+              alt={`Portrait of ${profile.name}`}
+              width="640"
+              height="640"
+              fetchpriority="high"
+              className="mb-5 h-36 w-36 rounded-2xl border border-line object-cover shadow-lg shadow-black/20 sm:h-40 sm:w-40"
+            />
+          )}
+          <div className="glass overflow-hidden rounded-2xl shadow-xl shadow-black/10">
+            <div className="flex items-center gap-2 border-b border-line px-4 py-3">
+              <span className="h-3 w-3 rounded-full bg-line" aria-hidden="true" />
+              <span className="h-3 w-3 rounded-full bg-line" aria-hidden="true" />
+              <span className="h-3 w-3 rounded-full bg-line" aria-hidden="true" />
+              <span className="ml-3 flex items-center gap-1.5 font-mono text-xs text-muted">
+                <MapPin className="h-3 w-3" aria-hidden="true" />
+                profile.txt
+              </span>
+            </div>
+            <dl className="space-y-3 p-5 font-mono text-sm">
+              {terminal.map(({ key, value }) => (
+                <div key={key} className="grid grid-cols-[6.5rem_1fr] gap-3">
+                  <dt className="text-accent">{key}</dt>
+                  <dd className="text-fg/90">{value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
         </motion.div>
       </div>
     </section>
