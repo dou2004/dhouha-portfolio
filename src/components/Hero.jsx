@@ -15,8 +15,7 @@ export default function Hero() {
 
   return (
     <section id="home" aria-labelledby="hero-title" className="hero-backdrop flex min-h-screen items-center pb-16 pt-28">
-      <div className="mx-auto grid w-full max-w-6xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-12">
-        <motion.div variants={container} initial="hidden" animate="show" className="lg:col-span-7">
+<div className="mx-auto grid w-full max-w-6xl grid-cols-[1fr_0.65fr] items-center gap-3 px-3 sm:gap-8 sm:px-8">        <motion.div variants={container} initial="hidden" animate="show" className="min-w-0">
           <motion.p variants={item} className="inline-flex items-center gap-2 rounded-full border border-line bg-surface/60 px-3 py-1 text-sm text-muted">
             <span className="h-2 w-2 rounded-full bg-accent" aria-hidden="true" />
             {profile.availability}
@@ -64,37 +63,19 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.35, ease: 'easeOut' }}
-          className="lg:col-span-5"
-        >
+className="min-w-0"        >
           {profile.photo && (
-            <img
-              src={assetUrl(profile.photo)}
-              alt={`Portrait of ${profile.name}`}
-              width="640"
-              height="640"
-              fetchpriority="high"
-              className="mb-5 h-36 w-36 rounded-2xl border border-line object-cover shadow-lg shadow-black/20 sm:h-40 sm:w-40"
-            />
-          )}
-          <div className="glass overflow-hidden rounded-2xl shadow-xl shadow-black/10">
-            <div className="flex items-center gap-2 border-b border-line px-4 py-3">
-              <span className="h-3 w-3 rounded-full bg-line" aria-hidden="true" />
-              <span className="h-3 w-3 rounded-full bg-line" aria-hidden="true" />
-              <span className="h-3 w-3 rounded-full bg-line" aria-hidden="true" />
-              <span className="ml-3 flex items-center gap-1.5 font-mono text-xs text-muted">
-                <MapPin className="h-3 w-3" aria-hidden="true" />
-                profile.txt
-              </span>
-            </div>
-            <dl className="space-y-3 p-5 font-mono text-sm">
-              {terminal.map(({ key, value }) => (
-                <div key={key} className="grid grid-cols-[6.5rem_1fr] gap-3">
-                  <dt className="text-accent">{key}</dt>
-                  <dd className="text-fg/90">{value}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
+  <div className="mb-8 flex justify-center lg:justify-end">
+    <img
+      src={assetUrl(profile.photo)}
+      alt={`Portrait of ${profile.name}`}
+      width="640"
+      height="640"
+      fetchpriority="high"
+className="h-28 w-28 rounded-full border-2 border-accent object-cover shadow-xl shadow-accent/20 sm:h-48 sm:w-48 md:h-64 md:w-64 lg:h-[28rem] lg:w-[28rem]"    />
+  </div>
+)}
+         
         </motion.div>
       </div>
     </section>
